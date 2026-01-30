@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    font-family: "Poppins", sans-serif;
+    color-scheme: dark;
+    --custom-bg-color: #000000;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+body{
+    background-color: var(--custom-bg-color);
+}
+
